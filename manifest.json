@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Hachimi Gemini",
+  "version": "1.0.0",
+  "description": "A dark violet theme with a starry anime illustration.",
+  "theme": {
+    "images": {
+      "theme_ntp_background": "background.png"
+    },
+    "colors": {
+      "frame": [
+        23,
+        15,
+        33
+      ],
+      "toolbar": [
+        34,
+        25,
+        44
+      ],
+      "tab_text": [
+        245,
+        239,
+        250
+      ],
+      "ntp_background": [
+        15,
+        8,
+        23
+      ],
+      "ntp_text": [
+        245,
+        239,
+        250
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "center top",
+      "ntp_background_repeat": "no-repeat"
+    }
+  },
+  "icons": {
+    "128": "icon128.png"
+  }
+}
