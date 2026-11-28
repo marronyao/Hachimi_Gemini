@@ -1,4 +1,4 @@
-# Hachimi Gemini
+# Chrome Theme: Hachimi Gemini
 
 Hachimi Gemini is an unofficial Chrome theme that imagines Google Gemini as an anime character. A cluster of Google product logos sits in the upper-left corner of the new tab artwork. The tabs and toolbar pick up the deep violet of the background.
 
