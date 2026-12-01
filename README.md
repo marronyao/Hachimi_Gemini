@@ -4,6 +4,10 @@ Hachimi Gemini is an unofficial Chrome theme that imagines Google Gemini as an a
 
 ![Hachimi Gemini new tab artwork](background.png)
 
+## Install from the Chrome Web Store
+
+Open [Hachimi Gemini in the Chrome Web Store](https://chromewebstore.google.com/detail/moalkgkakcggnfmmjlcghebgepdibehf) in desktop Chrome and select **Add to Chrome**.
+
 ## Try the theme locally
 
 1. Download the ZIP from the green **Code** menu and extract it.
